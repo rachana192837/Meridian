@@ -1,0 +1,12 @@
+{
+  "name": "meridian",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter api dev",
+    "build": "pnpm --filter api build"
+  },
+  "dependencies": {
+    "fastify": "^5.8.5"
+  }
+}
